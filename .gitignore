@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Playwright outputs
+test-results/
+playwright-report/
+
+# Allure outputs
+reports/allure-results/
+reports/playwright-report/
+reports/allure-report/
+
+# IDE
+.vscode/
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
